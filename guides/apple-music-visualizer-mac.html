@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A music visualizer for Apple Music on the Mac, with lyrics</title>
+<meta name="description" content="The Music app's visualizer never shows the words. How to get 3D scenes that react to Apple Music, Spotify or YouTube, with synced lyrics.">
+<link rel="icon" href="../img/icon.png">
+<meta property="og:title" content="A music visualizer for Apple Music on the Mac, with lyrics">
+<meta property="og:description" content="The Music app's visualizer never shows the words. How to get 3D scenes that react to Apple Music, Spotify or YouTube, with synced lyrics.">
+<meta property="og:image" content="https://4nand1.github.io/locklyrics-releases/img/mac-aurora.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  body { margin: 0; background: #0b0714; color: #f4f0fa; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 80px; }
+  a { color: #ff5f9e; } h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; letter-spacing: -0.02em; } h2 { margin-top: 36px; }
+  .dim { color: #b3a9c6; } img { width: 100%; height: auto; border-radius: 14px; }
+  .btn { display: inline-block; background: #ff5f9e; color: #1a0612; font-weight: 700; text-decoration: none; padding: 12px 24px; border-radius: 999px; }
+  code { background: #ffffff14; padding: 2px 6px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<main>
+<p><a href="../">← LockLyrics</a></p>
+<h1>A music visualizer for Apple Music on the Mac, with lyrics</h1>
+<p class="dim">4 min read</p>
+<p>The Music app on the Mac has a built-in visualizer (Window → Visualizer), but it never shows the words, and Spotify or YouTube in a browser have none. If you want the screen to move with the beat and sing along at the same time, you need something that listens to the music itself.</p>
+<h2>How an audio-reactive visualizer works</h2>
+<p>A video wallpaper plays the same loop whatever is on. An audio-reactive one listens to the sound your Mac is playing and draws the next frame from it: a kick drum swells the scene, the bass shifts its color, a quiet verse calms it down. Because it listens to the sound and not to one app, it works with Apple Music, Spotify and YouTube alike, without signing in to any of them.</p>
+<h2>LockLyrics: ten scenes that move with the music and the words</h2>
+<img src="../img/mac-aurora.jpg" alt="Northern lights scene with a sung word over a glowing sea" loading="lazy">
+<p>LockLyrics listens to the sound your Mac plays and finds the beat, the bass and each sung word as they happen. Ten 3D scenes (Synthwave, Tunnel, Vortex, Sphere, Northern lights, Moire, Tide, Voxels, Terrain and Orbit) answer each beat within a frame, and every scene writes the sung word into its own world.</p>
+<ul>
+<li><b>On the lock screen:</b> lock the Mac while a song plays.</li>
+<li><b>Full screen:</b> menu bar → Full-screen player (<code>⌘F</code>); press <b>S</b> for the next lyric style.</li>
+<li><b>As your desktop:</b> a live music wallpaper under your windows.</li>
+</ul>
+<h2>Privacy</h2>
+<p>The sound is analysed on your Mac and never recorded or sent. Only the song's title and artist go to lyric and artwork services to find its words and pictures. No account, no analytics.</p>
+
+<p style="margin-top:40px"><a class="btn" href="https://github.com/4nand1/locklyrics-releases/releases/latest/download/LockLyrics.dmg">Download LockLyrics for Mac</a></p>
+<p class="dim">Free · macOS 14 or later · Apple Silicon and Intel</p>
+</main>
+</body>
+</html>

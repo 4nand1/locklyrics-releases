@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to show synced lyrics on the Mac lock screen</title>
+<meta name="description" content="macOS shows the song on the lock screen but not its lyrics. Here is how to get word-by-word lyrics there, for Apple Music, Spotify and YouTube.">
+<link rel="icon" href="../img/icon.png">
+<meta property="og:title" content="How to show synced lyrics on the Mac lock screen">
+<meta property="og:description" content="macOS shows the song on the lock screen but not its lyrics. Here is how to get word-by-word lyrics there, for Apple Music, Spotify and YouTube.">
+<meta property="og:image" content="https://4nand1.github.io/locklyrics-releases/img/mac-nightdrive.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  body { margin: 0; background: #0b0714; color: #f4f0fa; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 80px; }
+  a { color: #ff5f9e; } h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; letter-spacing: -0.02em; } h2 { margin-top: 36px; }
+  .dim { color: #b3a9c6; } img { width: 100%; height: auto; border-radius: 14px; }
+  .btn { display: inline-block; background: #ff5f9e; color: #1a0612; font-weight: 700; text-decoration: none; padding: 12px 24px; border-radius: 999px; }
+  code { background: #ffffff14; padding: 2px 6px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<main>
+<p><a href="../">← LockLyrics</a></p>
+<h1>How to show synced lyrics on the Mac lock screen</h1>
+<p class="dim">4 min read</p>
+<p>When a song plays and you lock your Mac, macOS shows a small Now Playing control: the title, the artist, play and pause. It never shows the lyrics, even when Apple Music has them. If you leave music playing on a locked Mac, at a desk, a party or late at night, the screen has nothing to sing along to.</p>
+<h2>What macOS does by itself</h2>
+<ul>
+<li>The lock screen's Now Playing control: title, artist, cover, play/pause and skip.</li>
+<li>Apple Music's own lyrics view, inside the Music window only. It goes away as soon as the Mac locks.</li>
+<li>Spotify's lyrics, inside the Spotify window only.</li>
+</ul>
+<h2>Lyrics on the lock screen with LockLyrics</h2>
+<p>LockLyrics is a free menu-bar app that draws the playing song's lyrics, word by word, on the lock screen itself, over a 3D scene that moves with the music.</p>
+<img src="../img/mac-saturn.jpg" alt="Lyrics on a locked MacBook over a ringed planet" loading="lazy">
+<ol>
+<li><a href="../">Download LockLyrics</a> and drag it onto Applications.</li>
+<li>Open it. The first time, macOS asks you to allow it under System Settings → Privacy &amp; Security → <b>Open Anyway</b>, because it is not notarized yet.</li>
+<li>The welcome page asks for your music players and the sound your Mac plays (for the beat). Allow both.</li>
+<li>Play a song in Apple Music, Spotify, or YouTube in a browser, and lock the Mac (<code>⌃⌘Q</code>).</li>
+</ol>
+<p>The lyrics follow the song as it plays. Touch the keyboard or the mouse and they step aside so the password field shows; they come back after a few idle seconds.</p>
+<h2>Where the lyrics come from</h2>
+<p>LockLyrics looks the song up by its title and artist in public lyric services (NetEase for word-by-word timing, LRCLIB line by line). For Mongolian songs it tries again in Latin spelling. When a song has no lyrics, its title and artist words fill the screen instead, and the scene still moves with the music.</p>
+<h2>Does it need a new macOS?</h2>
+<p>No. It works from macOS 14 Sonoma onward, on Apple Silicon and Intel Macs.</p>
+
+<p style="margin-top:40px"><a class="btn" href="https://github.com/4nand1/locklyrics-releases/releases/latest/download/LockLyrics.dmg">Download LockLyrics for Mac</a></p>
+<p class="dim">Free · macOS 14 or later · Apple Silicon and Intel</p>
+</main>
+</body>
+</html>
