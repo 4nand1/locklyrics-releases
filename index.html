@@ -31,6 +31,7 @@
   .card { background: var(--card); border-radius: 16px; padding: 20px 24px; }
   code { background: #ffffff14; padding: 2px 6px; border-radius: 6px; }
   .hero { margin: 40px auto 0; max-width: 980px; }
+  .hero video { width: 100%; height: auto; display: block; border-radius: 14px; margin-bottom: 28px; }
   .hero img, .mac img { width: 100%; height: auto; display: block; }
   .looks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 20px; margin-top: 20px; }
   .mac figcaption { margin-top: 4px; font-size: 15px; } .mac figcaption b { display: block; }
@@ -59,6 +60,7 @@
     </div>
     <a class="btn" id="dl" data-mn="Mac-д татах" href="https://github.com/4nand1/locklyrics-releases/releases/latest/download/LockLyrics.dmg">Download for Mac</a>
     <p class="note" data-mn="Үнэгүй · хувилбар &lt;span id=&quot;ver&quot;&gt;1.6&lt;/span&gt; · 5 MB · macOS 14 ба түүнээс шинэ · Apple Silicon болон Intel · &lt;a href=&quot;https://github.com/4nand1/locklyrics-releases/releases&quot;&gt;бүх хувилбар&lt;/a&gt;">Free · version <span id="ver">1.6</span> · 5 MB · macOS 14 or later · Apple Silicon and Intel · <a href="https://github.com/4nand1/locklyrics-releases/releases">all versions</a></p>
+    <div class="hero"><video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="img/mac-nightdrive.jpg" aria-label="Four of the 3D scenes moving with a song: Synthwave, Orbit, Tide and Northern lights" width="1280" height="832"><source src="img/hero.mp4" type="video/mp4"></video></div>
     <div class="hero"><img src="img/mac-nightdrive.jpg" alt="LockLyrics on a MacBook: the Night drive look, a sung word over wireframe hills under the song's cover as the sun" width="1600" height="1000"></div>
   </header>
 
@@ -126,6 +128,8 @@
   let saved = null; try { saved = localStorage.lang; } catch (e) {}
   if ((saved || (navigator.language || "").slice(0, 2)) === "mn") setLang("mn");
   document.getElementById("lang").onclick = () => setLang(lang === "mn" ? "en" : "mn");
+  // ponytail: reduced motion keeps the still poster
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { const v = document.getElementById("heroVideo"); v.removeAttribute("autoplay"); v.pause(); }
   fetch("https://api.github.com/repos/4nand1/locklyrics-releases/releases/latest").then(r => r.ok ? r.json() : null).then(j => {
     if (!j) return;
     ver = j.tag_name.replace(/^v/, ""); document.getElementById("ver").textContent = ver;
