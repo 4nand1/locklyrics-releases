@@ -37,6 +37,10 @@
   .mac figcaption { margin-top: 4px; font-size: 15px; } .mac figcaption b { display: block; }
   .mac figcaption span { color: var(--dim); font-size: 14px; }
   .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px; margin-top: 20px; align-items: start; }
+  .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-top: 16px; }
+  .spec { background: var(--card); border-radius: 14px; padding: 16px 18px; } .spec span { display: block; color: var(--dim); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; } .spec b { font-size: 19px; }
+  .faq details { border-bottom: 1px solid #ffffff1a; padding: 12px 0; } .faq summary { cursor: pointer; font-weight: 600; } .faq p { color: var(--dim); margin: 8px 0 0; }
   footer { color: var(--dim); font-size: 14px; margin-top: 56px; text-align: center; }
   a { color: var(--accent); }
   .phone { display: none; }
@@ -91,6 +95,23 @@
     <li data-mn="&lt;b&gt;Монгол дуу ч ажиллана:&lt;/b&gt; үг олдохгүй бол латин үсгээр дахин хайж, дэлгүүрт ковер байхгүй бол таны Music сангаас авна."><b>Mongolian songs work too:</b> when the lyrics aren't found it tries again in Latin spelling, and takes the cover from your Music library when the store has none.</li>
   </ul>
 
+  <h2 data-mn="Яагаад LockLyrics вэ">Why LockLyrics</h2>
+  <section class="why">
+      <div class="card"><p style="margin:0" data-mn="&lt;b&gt;Дууны үг, 3D орчин нэг апп-д&lt;/b&gt;&lt;br&gt;Үг бүр арван 3D ертөнцийн дотор бичигдэнэ: visualizer, lyrics апп хоёрыг зэрэг ажиллуулах хэрэггүй."><b>Lyrics and scenes in one app</b><br>Word-by-word lyrics written into ten 3D worlds, not a visualizer and a lyrics app side by side.</p></div>
+      <div class="card"><p style="margin:0" data-mn="&lt;b&gt;Lock screen, macOS 14-өөс&lt;/b&gt;&lt;br&gt;Хамгийн сүүлийн macOS шаардлагагүй: Sonoma, Sequoia болон түүнээс хойшхи."><b>Your lock screen, from macOS 14</b><br>No need for the newest macOS: Sonoma, Sequoia and later.</p></div>
+      <div class="card"><p style="margin:0" data-mn="&lt;b&gt;Монгол дуу&lt;/b&gt;&lt;br&gt;Үгийг латин үсгээр ч хайж олно, ковер нь таны Music сангаас."><b>Mongolian songs</b><br>Lyrics found in Latin spelling too, covers from your Music library.</p></div>
+      <div class="card"><p style="margin:0" data-mn="&lt;b&gt;Бүртгэлгүй, захиалгагүй&lt;/b&gt;&lt;br&gt;Нэвтрэх зүйл байхгүй. Үнэгүй."><b>No account, no subscription</b><br>Nothing to sign in to. Free.</p></div>
+  </section>
+
+  <h2 data-mn="Яаж сонсдог вэ">How it listens</h2>
+  <p style="color:var(--dim);margin-top:0" data-mn="LockLyrics таны Mac-ын гаргаж буй дууг сонсож, бит, басс, дуулсан үг бүрийг тэр дор нь олж, scene-ийг тэдгээрээр хөдөлгөнө. Юу ч бичиж авахгүй.">LockLyrics hears the sound your Mac plays, finds the beat, the bass and every sung word as they happen, and moves the scene with them. Nothing is recorded.</p>
+  <section class="specs">
+      <div class="spec"><span data-mn="Аудио">Audio</span><b data-mn="Mac дээр чинь үлдэнэ">Stays on your Mac</b></div>
+      <div class="spec"><span data-mn="Рендер">Rendering</span><b data-mn="GPU, Metal">GPU, Metal</b></div>
+      <div class="spec"><span data-mn="Lock screen">Lock screen</span><b data-mn="macOS 14 ба түүнээс шинэ">macOS 14 and later</b></div>
+      <div class="spec"><span data-mn="Үнэ">Price</span><b data-mn="Үнэгүй">Free</b></div>
+  </section>
+
   <h2 data-mn="Суулгах">Install</h2>
   <div class="card">
     <ol>
@@ -104,6 +125,18 @@
 
   <h2 data-mn="Нууцлал">Privacy</h2>
   <p data-mn="Үг болон зургийг олохын тулд тоглож буй дууны нэр, уран бүтээлчийг үг, зургийн үйлчилгээ рүү (LRCLIB, NetEase, iTunes Search API, TheAudioDB, Deezer) илгээнэ. Дууны дохиог битийг олохын тулд Mac дээр чинь шинжилдэг, хэзээ ч бичиж авахгүй, илгээхгүй. Тоглуулсан дуунуудын үг, ковер дараагийн удаа шууд гарахын тулд Mac дээр хадгалагдана; Settings-ээс устгаж болно. Бүртгэл, analytics, хяналт байхгүй.">The playing song's title and artist are sent to lyric and artwork services (LRCLIB, NetEase, the iTunes Search API, TheAudioDB, Deezer) to find its lyrics and pictures. The sound is analysed on your Mac for the beat and never recorded or sent. The lyrics and covers of songs you play are kept on your Mac so they show at once next time; Settings clears them. No accounts, no analytics, no tracking.</p>
+
+  <h2 data-mn="Түгээмэл асуулт">Questions</h2>
+  <section class="faq">
+    <details><summary data-mn="Ямар апп-уудтай ажилладаг вэ?">Which apps does it work with?</summary><p data-mn="Apple Music, Spotify, хөтөч дээр тоглож буй YouTube, YouTube Music, Spotify. Дуу болгонд тохиргоо хэрэггүй.">Apple Music, Spotify, and YouTube, YouTube Music or Spotify playing in a browser. No setup per song.</p></details>
+    <details><summary data-mn="Яагаад macOS Open Anyway гэж асуудаг вэ?">Why does macOS ask me to Open Anyway?</summary><p data-mn="LockLyrics одоогоор Apple-аар notarize хийгдээгүй. System Settings → Privacy &amp; Security дээр ганц удаа зөвшөөрнө; алхмууд нь Суулгах хэсэгт бий.">LockLyrics is not notarized by Apple yet. You allow it once in System Settings → Privacy & Security; the steps are under Install.</p></details>
+    <details><summary data-mn="Миний сонсож буйг бичиж авдаг уу?">Does it record what I listen to?</summary><p data-mn="Үгүй. Дууг битийг олохын тулд Mac дээр чинь шинжилдэг, хэзээ ч бичиж авахгүй, илгээхгүй. Зөвхөн дууны нэр, уран бүтээлчийг үг, зургийн үйлчилгээ рүү илгээнэ.">No. The sound is analysed on your Mac for the beat and never recorded or sent. Only the song's title and artist go to lyric and artwork services.</p></details>
+    <details><summary data-mn="Батарей их иддэг үү?">Will it drain my battery?</summary><p data-mn="Батарей дээр эсвэл Mac халсан үед scene-үүд жижиг хэмжээгээр зурагдаж 60 fps-ээ хадгална; Low Power Mode-д 30 болно. Desktop skin-ийг унтраавал зөвхөн lock screen болон тоглуулагч дээр ажиллана.">On battery or a warm Mac the scenes draw at a smaller size and keep 60 fps; Low Power Mode drops to 30. Turn the desktop skin off and it only runs on the lock screen and in the player.</p></details>
+    <details><summary data-mn="Үггүй дуу бол яах вэ?">What if a song has no lyrics?</summary><p data-mn="Оронд нь дууны нэр, уран бүтээлчийн үгс бар тутамд нэг одоор одны ордныг ургуулна, scene нь хөгжмөөрөө хөдөлсөөр байна.">The title and artist words grow the constellation instead, one star per bar, and the scene still moves with the music.</p></details>
+    <details><summary data-mn="Үнэхээр үнэгүй юу?">Is it really free?</summary><p data-mn="Тийм. Бүртгэлгүй, зар сурталчилгаагүй, хяналтгүй.">Yes. No account, no ads, no tracking.</p></details>
+  </section>
+
+  <p style="text-align:center;margin-top:40px" class="note"><a href="guides/lock-screen-lyrics-mac.html">Lyrics on the Mac lock screen</a> · <a href="guides/apple-music-visualizer-mac.html">A visualizer for Apple Music, with lyrics</a></p>
 
   <footer data-mn="LockLyrics by 4nand1 · Дууны үг нь зохиогч, хэвлэн нийтлэгчдийнх. Эдгээр зурган дээрх &quot;Midnight Signal&quot; by Nova Lane дуу нь зохиомол.">LockLyrics by 4nand1 · Lyrics belong to their writers and publishers. The song in these pictures, "Midnight Signal" by Nova Lane, is made up for them.</footer>
 </main>
