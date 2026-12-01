@@ -33,11 +33,13 @@
   .hero { margin: 40px auto 0; max-width: 980px; }
   .hero video { width: 100%; height: auto; display: block; border-radius: 14px; margin-bottom: 28px; }
   .hero img, .mac img { width: 100%; height: auto; display: block; }
-  .looks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 20px; margin-top: 20px; }
+  .looks { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 20px; margin-top: 20px; }
+  .looks figure { flex: 0 1 calc((100% - 40px) / 3); }   /* seven looks: the last row is centred */
+  @media (max-width: 760px) { .looks figure { flex-basis: 100%; } }
   .mac figcaption { margin-top: 4px; font-size: 15px; } .mac figcaption b { display: block; }
   .mac figcaption span { color: var(--dim); font-size: 14px; }
   .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px; margin-top: 20px; align-items: start; }
-  .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; }
   .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-top: 16px; }
   .spec { background: var(--card); border-radius: 14px; padding: 16px 18px; } .spec span { display: block; color: var(--dim); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; } .spec b { font-size: 19px; }
   .faq details { border-bottom: 1px solid #ffffff1a; padding: 12px 0; } .faq summary { cursor: pointer; font-weight: 600; } .faq p { color: var(--dim); margin: 8px 0 0; }
@@ -64,13 +66,13 @@
     </div>
     <a class="btn" id="dl" data-mn="Mac-д татах" href="https://github.com/4nand1/locklyrics-releases/releases/latest/download/LockLyrics.dmg">Download for Mac</a>
     <p class="note" data-mn="Үнэгүй · хувилбар &lt;span id=&quot;ver&quot;&gt;1.6&lt;/span&gt; · 5 MB · macOS 14 ба түүнээс шинэ · Apple Silicon болон Intel · &lt;a href=&quot;https://github.com/4nand1/locklyrics-releases/releases&quot;&gt;бүх хувилбар&lt;/a&gt;">Free · version <span id="ver">1.6</span> · 5 MB · macOS 14 or later · Apple Silicon and Intel · <a href="https://github.com/4nand1/locklyrics-releases/releases">all versions</a></p>
-    <div class="hero"><video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="img/mac-nightdrive.jpg" aria-label="Four of the 3D scenes moving with a song: Synthwave, Orbit, Tide and Northern lights" width="1280" height="832"><source src="img/hero.mp4" type="video/mp4"></video></div>
-    <div class="hero"><img src="img/mac-nightdrive.jpg" alt="LockLyrics on a MacBook: the Night drive look, a sung word over wireframe hills under the song's cover as the sun" width="1600" height="1000"></div>
+    <div class="hero"><video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="img/hero-poster.jpg" aria-label="The sung words written into two 3D scenes, Northern lights and Tide" width="1280" height="832"><source src="img/hero.mp4" type="video/mp4"></video></div>
   </header>
 
   <h2 data-mn="Долоон бэлэн загвар">Seven ready-made looks</h2>
   <p style="color:var(--dim);margin-top:0" data-mn="Нэг товшилтоор lock screen, бүтэн дэлгэцийн тоглуулагч, desktop дээр. Арван 3D орчны аль нь ч 23 үгийн хэв маягийн аль нь ч ард нь тавигдаж болно.">One click each, on the lock screen, the full-screen player and the desktop. Any of the ten scenes goes behind any of the 23 lyric styles too.</p>
   <section class="looks">
+    <figure class="mac"><img loading="lazy" src="img/mac-nightdrive.jpg" alt="Night drive look on a locked MacBook: a sung word over wireframe hills under the song's cover as the sun"><figcaption data-mn="&lt;b&gt;Шөнийн аялал&lt;/b&gt;&lt;span&gt;Дууны ковер нар болж, утсан толгодын дээгүүр мандана&lt;/span&gt;"><b>Night drive</b><span>The song's cover as the sun over wireframe hills</span></figcaption></figure>
     <figure class="mac"><img loading="lazy" src="img/mac-hologram.jpg" alt="Hologram look"><figcaption data-mn="&lt;b&gt;Hologram&lt;/b&gt;&lt;span&gt;Гэрлийн хөвөгч тэнгис, нэг том үг&lt;/span&gt;"><b>Hologram</b><span>A floating sea of light, one huge word</span></figcaption></figure>
     <figure class="mac"><img loading="lazy" src="img/mac-saturn.jpg" alt="Saturn look"><figcaption data-mn="&lt;b&gt;Saturn&lt;/b&gt;&lt;span&gt;Ковер нь цагирагтай гараг, бадаг нь одны ордон&lt;/span&gt;"><b>Saturn</b><span>The cover as a ringed planet, the verse as a constellation</span></figcaption></figure>
     <figure class="mac"><img loading="lazy" src="img/mac-aurora.jpg" alt="Northern lights look"><figcaption data-mn="&lt;b&gt;Туйлын туяа&lt;/b&gt;&lt;span&gt;Гэрэлтэх тэнгист тусах гэрлийн хөшиг&lt;/span&gt;"><b>Northern lights</b><span>Curtains of light mirrored in a glowing sea</span></figcaption></figure>
@@ -92,7 +94,6 @@
     <li data-mn="Бит, басс, дуулсан үг бүрт хариу үзүүлдэг арван 3D орчин, 23 үгийн хэв маяг.">Ten 3D scenes and 23 lyric styles that react to the beat, the bass and every sung word.</li>
     <li data-mn="Хөгжмийн хэмнэлээр дэлгэцийн хүрээгээр гүйх гэрэл.">A frame light around the screen in time with the music.</li>
     <li data-mn="Дуу эхлэхэд жижиг карт үгийг санал болгоно.">When a song starts, a small card offers the lyrics.</li>
-    <li data-mn="&lt;b&gt;Монгол дуу ч ажиллана:&lt;/b&gt; үг олдохгүй бол латин үсгээр дахин хайж, дэлгүүрт ковер байхгүй бол таны Music сангаас авна."><b>Mongolian songs work too:</b> when the lyrics aren't found it tries again in Latin spelling, and takes the cover from your Music library when the store has none.</li>
   </ul>
 
   <h2 data-mn="Яагаад LockLyrics вэ">Why LockLyrics</h2>
